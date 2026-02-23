@@ -1,4 +1,5 @@
 Desafio Super Trunfo - Países - Cadastro das Cartas
+
 Bem-vindo ao desafio "Super Trunfo - Países"! No jogo Super Trunfo, os jogadores comparam as propriedades das cartas para determinar a mais forte. O tema deste Super Trunfo é "Países," onde você comparará as propriedades das cidades.
 
 A empresa MateCheck contratou você para desenvolver a parte inicial do jogo, que consiste no cadastro das cartas.
@@ -54,6 +55,7 @@ O resultado das comparações será exibido claramente para cada propriedade.
 📥 Entrada e 📤 Saída de Dados:
 O usuário insere as cartas a serem comparadas.
 O sistema exibe os resultados das comparações, indicando a carta vencedora para cada propriedade.
+
 Ao concluir todos os níveis, você terá criado um sistema incial para o jogo Super Trunfo, com funcionalidades de cadastro, cálculo e comparação de propriedades.
 
 Boa sorte e divirta-se programando!
